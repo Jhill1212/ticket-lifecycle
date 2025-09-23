@@ -34,7 +34,8 @@ Here you will see a few examples of how things will be in osTicket.<br />
 
 </p>
 <p>
-First, download the folder and extract everything onto your desktop. These files will be used to not only download osTicket but also its dependencies.
+  Alright, Lets start by making our first ticket. Go to the url: http://localhost/osTicket. Press open new ticket and enter the details of who will be creating it. After entering these you may select a topic and begin putting in the issue details. You may then press create ticket.
+  
 </p>
 <br />
 
@@ -42,7 +43,7 @@ First, download the folder and extract everything onto your desktop. These files
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Next, click the windows button and navigate to the control panel of your computer. Then navigate to uninstall programs and head to "Turn Windows features on or off" on the left side of the screen. In this screen you will want to check the Internet Information Services box and expand the drop-down menu for it.
+Navigate back to the control panel and you will see that it has appeared in the tickets window. Clicking on the ticket will allow you to see all the details from priority to what was written and also allows for you to communicate with the creator of the ticket. From here you will update the client.
 </p>
 <br />
 
@@ -50,7 +51,7 @@ Next, click the windows button and navigate to the control panel of your compute
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-From this drop down menu, expand the World Wide Web Services folder, Then expand the Application Development Features folder, and when here check the box for CGI. Then press ok. You may then load a web page in microsoft with the address "127.0.0.1"
+In this window you can change anything about the ticket thats needed. For instance, you can assign it to either certain members of staff or entire teams, set the severity of the ticket, change the date it needs to be done by, etc.
 </p>
 <br />
 
