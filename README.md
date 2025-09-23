@@ -50,7 +50,7 @@ Navigate back to the control panel and you will see that it has appeared in the 
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-In this window you can change anything about the ticket thats needed. For instance, you can assign it to either certain members of staff or entire teams, set the severity of the ticket, change the date it needs to be done by, etc.
+In this window you can change anything about the ticket thats needed. For instance, you can assign it to either certain members of staff or entire teams, set the severity of the ticket, change the date it needs to be done by, etc. From here you would work on whatever issue the ticket may have, for instance the example here is a login issue, every move you make should be told to the client even if nothing was done that day (or hour depending on the ticket). 
 </p>
 <br />
 
@@ -58,7 +58,7 @@ In this window you can change anything about the ticket thats needed. For instan
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Now that we have done that, access the osTicket installation files that we extracted. Now we are going to install PHPManager. Double click it, hit next, agree and hit next. Now we are going to install the Rewrite module. Just agree and hit install. 
+Once the issue is resolved, notify the client and ou can then go to the little flag icon and resolve the ticket to finish it up. 
 </p>
 <br />
 
