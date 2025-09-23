@@ -21,10 +21,9 @@ Here you will see a few examples of how things will be in osTicket.<br />
 
 <h2>List of Prerequisites</h2>
 
-- Item 1: A device to install OsTicket onto.
-- Item 2: A internet connection
-- Item 3: A web browser
-- Item 4: [This tutorial will be based on this folder](https://drive.google.com/uc?export=download&id=1b3RBkXTLNGXbibeMuAynkfzdBC1NnqaD)
+- Item 1: osTicket team meamber accounts
+- Item 2: Report options
+
 
 
 <h2>Installation Steps</h2>
